@@ -1,0 +1,8 @@
+Flask
+pandas
+numpy
+nltk
+matplotlib
+scipy
+vaderSentiment
+nrclex
